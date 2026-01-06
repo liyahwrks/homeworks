@@ -1,3 +1,8 @@
+# Как запускать этот контейнер:
+# 1. Собрать образ: docker build -t myapp . 
+# 2. Запустить контейнер: docker run -d -p 8000:8000 --name myapp-container myapp
+# 3. Проверить: curl http://localhost:8000/ping/  
+
 FROM python:3.13.5-slim
 
 WORKDIR /app
